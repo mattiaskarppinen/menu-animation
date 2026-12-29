@@ -1,36 +1,35 @@
 .menu {
-	display: flex;
-	flex-direction: row;
-			&:hover {
-			text-decoration: underline;
-			cursor: pointer;
-			}
+	display: inline-block;
+	&:hover {
+		text-decoration: underline;
+		cursor: pointer;
+	}
 }
 
 .menu-items {
-    opacity: 0;
+	opacity: 0;
 	visibility: hidden;
 	display: block;
-    padding: 1em;
-    position: absolute;
-    background-color: white;
-    min-width: 150px;
-    list-style: none;
-    box-shadow: 0 8px 16px rgba(29, 32, 219, 0.5);
+	padding: 1em;
+	position: absolute;
+	background-color: white;
+	min-width: 150px;
+	list-style: none;
+	box-shadow: 0 8px 16px rgba(56, 58, 209, 0.5);
 	transform: translateY(0);
 
-		transition:
-        opacity 0.5s ease-in-out,
-        transform 0.5s ease-in-out,
-        visibility 0.3s;
+	transition:
+		opacity 0.5s ease-in-out,
+		transform 0.5s ease-in-out,
+		visibility 0.3s;
 }
+
 input[type="checkbox"] {
-	position: relative;
 	display: none;
 }
+
 input[type="checkbox"]:checked + * {
-	display: block;
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(1em);
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(1em);
 }
